@@ -1,0 +1,17 @@
+{
+ "name": "unsb_nsf",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, below the independent-Gaussian reference",
+ "metric": "test NLL (nats / dim, 16 x 16 dequantised)",
+ "value": -2.7561,
+ "chance": 0.0891,
+ "first10_loss": -1.86053,
+ "last10_loss": -2.87289,
+ "gpu_h": 0.012,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 07:39",
+ "notes": "Neural Spline Flow (Durkan et al. 2019) coupling: 6 rational-quadratic spline coupling layers (8 bins, tail bound 4, linear tails), alternating checkerboard masks, MLP 512; 4000 steps; seed 777"
+}
